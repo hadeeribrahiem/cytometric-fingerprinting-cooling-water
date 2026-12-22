@@ -71,7 +71,7 @@ D2 was moderately negatively correlated with the number of cells per sample (Spe
 - D2 describes cell phenotypes, not species, and its absolute values depend on settings (bandwidth, cell number); only trends and comparisons are interpreted.
 - One measurement per sample and uneven group sizes (4 to 20 samples per phase); no statistical test between phases was done.
 - The resampling check used a single random draw.
-- Sensitivity to the gate position was not tested: [update this line if section 8c is done].
+- Sensitivity to the gate position was not tested.
 
 ## How to rerun
 ```r
