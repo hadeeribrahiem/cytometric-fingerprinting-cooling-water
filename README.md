@@ -1,6 +1,5 @@
 # Cytometric fingerprinting of a cooling water microbial community
 
-**Status:** in progress (started December 2026)
 **Type:** self-directed learning project using public tutorial data (no new biological finding is claimed)
 **Author:** Hadeer Ibrahiem
 
